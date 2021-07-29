@@ -1,4 +1,4 @@
-Welcome to the stardewValleyOutfitPlanner wiki!
+Welcome to the Queen of Sauce wiki!
 
 * [Database Schema and Backend Routes](https://github.com/cheshirekate8/queenOfSauce/wiki/Database-Schema-and-Backend-Routes)
 * [Wireframe and Frontend Routes](https://github.com/cheshirekate8/queenOfSauce/wiki/Wireframe-and-Frontend-Routes)
