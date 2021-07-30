@@ -1,5 +1,6 @@
-# Backend Routes
+<img src="https://github.com/cheshirekate8/queenOfSauce/blob/77e1b05c507a72a51b491f98ee9a7c0109c27e68/wikiDocs/drawSQL-export-2021-07-29_21_43.png" width="900px">
 
+# Backend Routes
 ## Users
 ```GET /api/users/```
 Returns the information for all users
@@ -34,6 +35,9 @@ Edit a fridge's name
 Delete a user's fridge
 
 ## Ingredients
+
+```GET /api/ingredients```
+Render all ingredients
 
 ```GET /api/ingredients/:id```
 Render a single ingredient
