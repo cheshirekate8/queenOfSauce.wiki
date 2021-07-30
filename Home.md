@@ -16,5 +16,5 @@ Credits:
   - Stardew Valley Font: [SVBold](https://fontstruct.com/fontstructions/show/1543428/svbold)
   - Stardew Valley Font: [SVThin](https://fontstruct.com/fontstructions/show/1543912/svthin)
 
-
+<a href="https://iconscout.com/icons/barn" target="_blank">Barn Glyph Icon</a> by <a href="https://iconscout.com/contributors/boosticon" target="_blank">Icon Pixel</a>
 
