@@ -35,3 +35,5 @@ Queen of Sauce is a Stardew Valley cooking app to help you track your ingredient
 * A recipe/ingredient search feature
 * Add a number input to the fridge ingredient form to add multiple of a single kind of ingredient.
 * Add a "My Recipes" component
+* Seed all in game recipes and ingredients
+* Set up a signifier between in-game and user-created recipes
