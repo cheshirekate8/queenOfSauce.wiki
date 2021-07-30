@@ -1,0 +1,53 @@
+# Backend Routes
+
+## Users
+```GET /api/users/```
+Returns the information for all users
+
+```GET /api/users/:id```
+Returns the information for one user
+
+## Sessions
+```GET /api/auth/```
+Returns the information for the logged in user
+
+```POST /api/auth/signup```
+Signs a new user up
+
+```POST /api/auth/login```
+Logs in a user
+
+```DELETE /api/auth/```
+Logs out a user
+
+## Fridges
+```POST /api/fridges```
+Create a new fridge for a user
+
+```GET /api/fridges/:id```
+Render a fridge and it's ingredients
+
+```PATCH /api/fridges/:id```
+Edit a fridge's name
+
+```DELETE /api/fridges/:id```
+Delete a user's fridge
+
+## Ingredients
+
+```GET /api/ingredients/:id```
+Render a single ingredient
+
+
+## Recipes
+```POST /api/recipes```
+Create a new recipe
+
+```GET /api/recipes/:id```
+Render a recipe and it's ingredients
+
+```PATCH /api/recipes/:id```
+Edit a recipe
+
+```DELETE /api/recipes/:id```
+Delete a user's recipe
