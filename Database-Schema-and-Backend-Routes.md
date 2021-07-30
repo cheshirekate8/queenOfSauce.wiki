@@ -42,6 +42,11 @@ Render all ingredients
 ```GET /api/ingredients/:id```
 Render a single ingredient
 
+```POST /api/ingredients```
+Add an ingredient to a fridge
+
+```DELETE /api/ingredients```
+Delete an ingredient to a fridge
 
 ## Recipes
 ```POST /api/recipes```
