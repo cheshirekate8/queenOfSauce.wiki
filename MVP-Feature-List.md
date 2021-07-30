@@ -33,3 +33,4 @@ Queen of Sauce is a Stardew Valley cooking app to help you track your ingredient
 * A logged in user can see if they can make the recipe with the ingredients in their fridge
 * A logged in user can cook something, and have that cooked item appear in their fridge, while removing the ingredients from their fridge.
 * A recipe/ingredient search feature
+* Add a number input to the fridge ingredient form to add multiple of a single kind of ingredient.
