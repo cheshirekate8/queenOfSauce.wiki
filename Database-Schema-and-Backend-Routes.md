@@ -8,12 +8,12 @@ Returns the information for all users
 ```GET /api/users/:id```
 Returns the information for one user
 
+```POST /api/users```
+Signs a new user up
+
 ## Sessions
 ```GET /api/auth/```
 Returns the information for the logged in user
-
-```POST /api/auth/signup```
-Signs a new user up
 
 ```POST /api/auth/login```
 Logs in a user
