@@ -12,3 +12,6 @@ Welcome to the Queen of Sauce wiki!
 Credits:
 - Images/Icons : [Stardew Valley Wiki](https://wallpaperaccess.com/stardew)
 - Website Background : [WallpaperAccess.com](https://wallpaperaccess.com/stardew)
+- Fonts:
+  - Stardew Valley Font: [The Fonts Magazine](https://thefontsmagazine.com/font/stardew-valley-font/)
+
