@@ -14,10 +14,9 @@ Queen of Sauce is a Stardew Valley cooking app to help you track your ingredient
 * A logged in user can create, edit, and delete a fridge.
 * A logged in user can add or remove an ingredient from their fridge.
 
-## 4. Recipes
-* A logged in user can create, edit, and delete their recipe.
-* A logged in user can render a list of all available recipes, which link to the individual pages.
-* A logged in user can render a specific recipe and see what ingredients it needs to be cooked.
+## 4. Ingredients
+* A logged in user can create, edit, and delete their custom ingredient.
+* A logged in user can render a list of all available recipes and see what ingredients it needs to be cooked.
 
 ## 5. Production README
 * Brief explanation of what the app is and does.
@@ -29,11 +28,14 @@ Queen of Sauce is a Stardew Valley cooking app to help you track your ingredient
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 6. Bonus Features
+## 6. Future Features
+* Custom Recipes
+* Add a "My Recipes" component
+* A logged in user can add and remove ingredients from their fridge.
+* A fridge can render how many of a single ingredient are in a fridge.
+* Add a number input to the fridge ingredient form to add multiple of a single kind of ingredient.
 * A logged in user can see if they can make the recipe with the ingredients in their fridge
 * A logged in user can cook something, and have that cooked item appear in their fridge, while removing the ingredients from their fridge.
 * A recipe/ingredient search feature
-* Add a number input to the fridge ingredient form to add multiple of a single kind of ingredient.
-* Add a "My Recipes" component
 * Seed all in game recipes and ingredients
 * Set up a signifier between in-game and user-created recipes
